@@ -1,0 +1,14 @@
+# Redis 插件默认配置
+pancake:
+  redis:
+    url: "redis://localhost:6379"
+    db: 0
+    password: null
+    key_prefix: "pancake:"
+    default_ttl: 3600
+    pool:
+      max_connections: 10
+      socket_timeout: 5
+      socket_connect_timeout: 5
+      retry_on_timeout: true
+    serializer: json

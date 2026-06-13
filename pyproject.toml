@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "pancake-redis"
+version = "0.2.0"
+description = "Pancake Redis Plugin — Spring Data Redis 风格，连接池、多种数据结构、JSON/Struct 序列化、注解缓存"
+authors = ["drayee <1473443474@qq.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "pancake_redis"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pancake_framework = ">=0.2.0"
+redis = "^5.0.0"
+
+[tool.poetry.plugins."pancake.plugins"]
+redis = "pancake_redis:Main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
